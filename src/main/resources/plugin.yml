@@ -1,0 +1,12 @@
+name: HackPlugin
+version: 1.0
+main: de.hack.HackPlugin
+api-version: "26.3"
+commands:
+  hack:
+    description: Hack-Befehle
+    usage: /hack <list|kick|invite|disable|enable>
+    permission: hack.use
+permissions:
+  hack.use:
+    default: op
